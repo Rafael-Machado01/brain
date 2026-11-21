@@ -28,6 +28,40 @@ class MainController extends Controller
         return view('edit_note', ['note' => $note]);
     }
 
+    public function editNoteSubmit(Request $request) {
+        // Validate
+         $request->validate([
+        "text_title" => "required|min:3|max:255",
+        "text_note" => "required|min:3|max:3000",
+    ], [
+        "text_title.required" => "O título é obrigatório",
+        "text_title.min" => "O título deve conter pelo menos :min caracteres",
+        "text_title.max" => "O título deve conter no máximo :max caracteres",
+        "text_note.required" => "A nota é obrigatória",
+        "text_note.min" => "A nota deve conter pelo menos :min caracteres",
+        "text_note.max" => "A nota deve conter no máximo :max caracteres",
+    ]);
+
+        // Decrypt Id exists?
+        if($request->note_id == null) {
+            return redirect()->to('home');
+        }
+
+        $noteId = Operations::decryptId($request->note_id);
+        
+        // Load originalNote
+
+        $note = Note::find($noteId);
+
+        // Update Note
+        $note->title = $request->text_title;
+        $note->text = $request->text_note;
+        $note->save();
+
+        // Redirect to home
+        return redirect()->route("home");
+    }
+
     public function deleteNote($id)
     {
         $noteId = Operations::decryptId($id);
@@ -39,7 +73,6 @@ class MainController extends Controller
         return view('new_note');
     }
     public function newNoteSubmit(Request $request) {
-    echo "Estou criando uma nova nota";
     $request->validate([
         "text_title" => "required|min:3|max:255",
         "text_note" => "required|min:3|max:3000",
@@ -58,13 +91,13 @@ class MainController extends Controller
     $note->user_id = $id;
     $note->title = $request->text_title;
     $note->text = $request->text_note;
-
     $note->save();
 
     return redirect()->route("home");
     }
-
-    public function editNoteSubmit($id){
-        return view('edit_note', ['id' => $id]);
+    public function deleteNote($id) {
+    $id = Operations::decryptId($id);
+    $note = Note::find($id);
+    return view('delete_note', ['note' => $note]);
     }
 }

@@ -14,15 +14,16 @@ class UsersTableSeeder extends Seeder
     public function run(): void
     {
         DB::table("users")->insert([
-            "username" => "admin",
-            "password" => bcrypt("admin"),
-            "created_at" => now(),
-        ],
-        [
-            "username"=> "rafa",
-            "password"=> bcrypt("1804"),
-             "created_at" => now(),
-        ],
-        );
+            [
+                "username" => "admin",
+                "password" => bcrypt("admin"),
+                "created_at" => now(),
+            ],
+            [
+                "username" => "rafa",
+                "password" => bcrypt("1804"),
+                "created_at" => now(),
+            ],
+        ]);
     }
 }
