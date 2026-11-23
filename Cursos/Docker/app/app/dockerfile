@@ -1,0 +1,47 @@
+FROM node:12-alpine
+WORKDIR /app
+# Crio o grupo dev e o usuario rafa que está nn grupo
+RUN addgroup dev -S && adduser -S -G dev rafa
+
+COPY package.json .
+# ADD seria para pegar arquivos online por url 
+# ADD https:localhost:3000/files/a.js
+# Se for uma copia simples use o copy se for um zip/web use o ADD
+
+# instalar dependencias
+RUN apk add --no-cache python2 g++ make
+# Executando a instalação do node_modules por exemplo.
+# Ainda como root: ajusta os donos e cria o dir do sqlite (o app escreve em /etc/todos)
+RUN yarn install --production \
+    && chown -R rafa:dev /app \
+    && mkdir -p /etc/todos \
+    && chown -R rafa:dev /etc/todos
+COPY . .
+# Variavel, por exemplo preciso usar a url da api esta definida aqui:
+# ENV API_URL=https://localhost:3000/api
+
+# Meu app roda na porta 3000, então libero o meu container a ouvir a porta 3000
+EXPOSE 3000
+
+# entra no usuario sem privilegio somente depois de instalar e ajustar as permissoes
+USER rafa
+
+# Rodando um comando como se fosse
+# node /src/index.js
+CMD ["node", "src/index.js"]
+
+# Qual a diferença do run para cmd? o run seria executado antes da app, e o cmd seria para rodar a app.
+
+# ROde com docker build -t app .
+ 
+# Colocar tags nas imagens
+# docker build -t app:tag
+
+# mudando a tag da image para meu user do dockerhub
+# docker image tag 7a256cfc sprintsz:app
+# compartilhar images como file
+
+# docker image save --o app.tar app:latest
+
+# para rodar 
+# docker image load -i app.tar

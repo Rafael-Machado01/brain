@@ -31,6 +31,7 @@ Meu vault de conhecimento pessoal.
 | [[Cursos/Vercel/React Foundations/React\|Vercel — React Foundations]] | [[React]], [[Components]], [[Props]], [[NextJS]] |
 | [[Cursos/Vercel/App Router/Layout\|Vercel — App Router]] | [[Layout]], [[Roteador]], [[Link]], [[Image]] |
 | [[Cursos/NextJs/Componente Reutilizável\|NextJs — Features dev-sync]] | [[Componente Reutilizável]], [[FlashMessage Component]], [[ImagePreviewComponent]], [[Renderização ternária]], [[Constantes]] |
+| [[Cursos/Docker/_index\|Docker]] | [[Dockerfile - Seção de imagens]], [[Docker Compose - stack Netflix]], [[Docker - erros de build e push]] |
 
 ## Livros
 
