@@ -1,3 +1,9 @@
+---
+tags: [tcc, projeto, pesquisa]
+tipo: projeto
+status: em andamento
+---
+
 # Brainstorm — TCC: App Mobile de Doação de Sangue e Medula Óssea
 
 ## 1. Visão geral
@@ -494,3 +500,13 @@ Isso reúne problema, solução, tecnologia, regra de negócio, instituição e 
 **Não escolher a stack ainda.** Primeiro transformar o brainstorm em: escopo fechado, requisitos funcionais/não funcionais, casos de uso e entidades do banco. Depois disso a stack tende a se definir sozinha.
 
 Possível desdobramento: uma especificação inicial do TCC com problema, justificativa, objetivo geral, objetivos específicos, escopo, requisitos, atores, casos de uso e módulos.
+
+---
+
+## Ideia original (rascunho)
+
+> App para doadores e pessoas que precisam doar sangue se conectarem.
+>
+> - Quiz para doadores para ver se são válidos para doar.
+> - Chat entre as pessoas, doador e receptor.
+> - Pesquisa sobre doação de medula óssea: como funciona e como se cadastrar.

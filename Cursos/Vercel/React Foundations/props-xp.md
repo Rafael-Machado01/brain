@@ -53,3 +53,8 @@ export default data;
 ````
 
 Gg!
+
+## Relacionado
+
+- [[Props no React (Vercel)]]
+- [[Components]]

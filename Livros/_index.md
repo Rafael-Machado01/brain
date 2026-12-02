@@ -7,27 +7,25 @@ tipo: index
 
 ## Lendo agora
 
-> Coloque seus livros em andamento na pasta `Atual/`
-
-## Concluídos
-
-> Livros finalizados vão para `Concluidos/`
+| Livro | Autor | Progresso |
+| --- | --- | --- |
+| [[As 48 leis do poder]] | Robert Greene | 56% |
 
 ## Fila de leitura
 
-> Livros que você quer ler ficam em `Fila/`
+| Livro | Autor | Status | Progresso |
+| --- | --- | --- | --- |
+| [[Pai Rico Pai Pobre]] | Robert T. Kiyosaki | fila | 72% |
+
+## Concluídos
+
+> Nenhum livro concluído ainda.
 
 ---
 
-### Como usar
+## Como registrar
 
-1. Crie uma nota em `Atual/` usando o template `livro`
-2. Preencha o frontmatter (autor, status, progresso)
-3. Adicione resumos por capítulo e insights
-4. Ao finalizar, mova para `Concluidos/` e atualize o status
-
-### Status possíveis
-- `lendo` — em andamento
-- `pausado` — temporariamente parado
-- `concluido` — finalizado
-- `fila` — ainda não começou
+1. Crie a nota na pasta `Livros/Atual/` ou `Livros/Fila/`.
+2. Use o template [[Templates/livro|livro]].
+3. Preencha `status`, `progresso` e `rating` no frontmatter.
+4. Ao terminar, mova para `Livros/Concluidos/` e mude o status para `concluido`.

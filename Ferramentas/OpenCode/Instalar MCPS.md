@@ -1,5 +1,7 @@
-## Context7 
-Para o opencode buscar duvidas nas docs oficiais.
+# Instalar MCPs no OpenCode
+
+## Context7
+Para o opencode buscar dúvidas nas docs oficiais.
 
 ```shell
 install

@@ -5,52 +5,53 @@ tipo: index
 
 # Brain
 
-Meu vault de conhecimento pessoal.
+Vault de conhecimento pessoal: faculdade, cursos, livros e ferramentas.
 
----
+## Áreas
 
-## Faculdade — Análise e Desenvolvimento de Sistemas
+| Área | Índice |
+| --- | --- |
+| Faculdade — ADS | [[Analise Desenvolvimento de Sistemas/_index\|Faculdade]] |
+| Cursos | [[Cursos/_index\|Cursos]] |
+| Livros | [[Livros/_index\|Livros]] |
+| Ferramentas | [[Ferramentas/_index\|Ferramentas]] |
+| YouTube | [[Youtube/_index\|YouTube]] |
+| Projetos | [[projects/_index\|Projetos]] |
 
-| Disciplina                                                          | Última nota          |                                                   |
-| ------------------------------------------------------------------- | -------------------- | ------------------------------------------------- |
-| [[Analise Desenvolvimento de Sistemas/Algoritmo/Aulas/Escopo\|Algoritmo]] | [[Variáveis]], [[Loop]], [[Funções]], [[Struct]] |
-| [[Analise Desenvolvimento de Sistemas/Banco de Dados/Aulas/SELECT\|Banco de Dados]] | [[INSERT]], [[UPDATE]], [[DELETE]], [[Modelagem]] |
-| [[Analise Desenvolvimento de Sistemas/Linguagem/poo/POO\|Linguagem — POO]] | [[This]], [[Encapsulamento]] |
-| [[Analise Desenvolvimento de Sistemas/Matematica/Conjuntos\|Matemática]] | [[Operações com Conjuntos]], [[Plano Cartesiano]] |
-| [[Analise Desenvolvimento de Sistemas/Computação/HTML/Listas\|Computação]] | HTML — Listas |
-| [[Analise Desenvolvimento de Sistemas/Lógica/Aulas/Operadores\|Lógica]] | [[Desafio dos baldes]] |
-| [[Analise Desenvolvimento de Sistemas/Gestão de Projetos/Revisão\|Gestão de Projetos]] | PMBOK, Escopo, TAP |
-| [[Analise Desenvolvimento de Sistemas/Estatística/Aulas/Porcentagem\|Estatística]] | Porcentagem, Arredondamento |
+## Revisão pendente
 
-## Cursos
+Features marcadas com `dominado: false`. A ideia é revisar até conseguir explicar a lógica sem olhar o código.
 
-| Curso                                       | Notas                        |                                                                                                                               |
-| ------------------------------------------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| [[Cursos/TipsCode/React/Props no React (TipsCode)\|TipsCode — React]] | [[Props no React (TipsCode)\|Props]], [[useState]], [[Spread Operator (TipsCode)\|Spread]], [[Destruction]] |
-| [[Cursos/TipsCode/JavaScript/Arrow Function\|TipsCode — JavaScript]] | [[Arrow Function]], [[Função Map]], [[Função Filter]] |
-| [[Cursos/Vercel/React Foundations/React\|Vercel — React Foundations]] | [[React]], [[Components]], [[Props no React (Vercel)\|Props]], [[NextJS]] |
-| [[Cursos/Vercel/App Router/Layout\|Vercel — App Router]] | [[Layout]], [[Roteador]], [[Link]], [[Image]] |
-| [[Cursos/NextJs/Componente Reutilizável\|NextJs — Features dev-sync]] | [[Componente Reutilizável]], [[FlashMessage Component]], [[ImagePreviewComponent]], [[Renderização ternária]], [[Constantes]] |
-| [[Cursos/Docker/_index\|Docker]] | [[Dockerfile - Seção de imagens]], [[Docker Compose - stack Netflix]], [[Docker - erros de build e push]] |
+```base
+filters:
+  and:
+    - file.hasTag("feature")
+    - note.dominado == false
+views:
+  - type: table
+    name: Features para revisar
+    order:
+      - file.name
+      - note.projeto
+      - note.nivel
+    sort:
+      - property: file.name
+        direction: ASC
+```
 
-## Livros
+## Acesso rápido
 
-> [[Livros/_index|Ver seção de livros]]
+- [[ideia|Backlog de ideias de notas]]
+- [[Cursos/NextJs/dev-sync/_index|dev-sync]]
+- [[Templates/aula|Template de aula]]
+- [[Templates/feature|Template de feature]]
+- [[Templates/projeto|Template de projeto]]
+- [[Ferramentas/OpenCode/AGENTS.md|AGENTS.md global]]
 
-## Youtube
+## Convenções
 
-| Nota                                                                | Canal               | Assunto                              |
-| ------------------------------------------------------------------- | ------------------- | ------------------------------------ |
-| [[Youtube/Pare de assistir tutorias de programação\|Tutorial Hell]] | Angelo Hervis - Dev | Projetos práticos, CI/CD, Trade-offs |
-
-## Projetos
-
-| Projeto | Status |
-| ------- | ------ |
-| [[Cursos/NextJs/dev-sync/_index\|dev-sync]] | Em desenvolvimento — Next.js + Prisma + Auth |
-
----
-
-### Tags
-
-`#aula` `#livro` `#exercicio` `#projeto` `#resumo` `#codigo` `#faculdade` `#curso` `#diario` `#feature`
+- **Índices:** cada área tem um `_index.md`; a home aponta para todos.
+- **Tags:** `aula`, `curso`, `exercicio`, `projeto`, `feature`, `livro`, `index`, além da tecnologia (`react`, `nextjs`, `sql`, `docker`).
+- **Frontmatter:** `tipo` define a natureza da nota; `dominado` e `nivel` são usados nas features.
+- **Links:** prefira wikilinks; use o caminho completo quando o nome da nota não for único.
+- **Binários:** PDFs e imagens ficam junto das notas; artefatos de build não são versionados.

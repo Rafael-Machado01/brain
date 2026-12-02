@@ -4,21 +4,30 @@ disciplina: "Linguagem"
 tipo: aula
 ---
 
-# 14
+# Aula 05 — Construtor, Destrutor e Escopo
 
-# 15
+## Construtor e Destrutor
 
 Construtor é uma função que inicializa a classe, por exemplo, existe ele com argumentos e ele por padrão.
-Construtor() : id(0) nome("Construtor Padrão") {};
+`Construtor() : id(0) nome("Construtor Padrão") {};`
 
-Destrutor é para limpar a memória pós execução
+Destrutor é para limpar a memória pós execução.
 
-# 16
+## Escopo
 
 Escopo é aonde podemos usar variáveis.
 
+```cpp
 void imprimir() {
 int x;
 cout << x;
 }
 cout << x; // Isso é um erro de escopo x não está acessível aqui
+```
+
+## Relacionado
+
+- [[Construtor]]
+- [[POO]]
+- [[This]]
+- [[Encapsulamento]]

@@ -1,3 +1,5 @@
+# AppImage — criar atalho
+
 Ele não é um instalador, então precisamos manter ele no sistema e criar um atalho para executar.
 
 No nosso caso vamos guardar ``` www/apps/```

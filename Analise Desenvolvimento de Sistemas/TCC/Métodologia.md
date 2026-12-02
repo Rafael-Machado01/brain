@@ -1,3 +1,10 @@
+---
+tags: [tcc, pesquisa, metodologia]
+tipo: pesquisa
+---
+
+# Metodologia
+
 1. Como é
 2. Etapas
 3. Levantamento de requisitos

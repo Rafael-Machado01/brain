@@ -30,3 +30,8 @@ console.log(nameRef.current.value) // Pegamos o valor do input qnd o usuario ati
     
 - `useRef` **atualiza a referência, mas NÃO causa re-render**.
 
+## Relacionado
+
+- [[useState]]
+- [[Estados]]
+

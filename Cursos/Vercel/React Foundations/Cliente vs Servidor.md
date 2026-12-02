@@ -11,3 +11,9 @@ fonte: "Vercel"
 ## Cliente se refere ao navegador do usuário e oque ele é mostrado para ele
 
 ## Servidor se refere ao computador ou data center que armazena o código (backend) recebe solicitações do cliente e retorna, algo como um calculo ou reposta.
+
+## Relacionado
+
+- [[React]]
+- [[NextJS]]
+- [[UI]]

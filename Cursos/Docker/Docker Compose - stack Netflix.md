@@ -1,5 +1,5 @@
 ---
-tags: [aula, docker, compose, orquestração, cursos]
+tags: [aula, docker, compose, orquestracao, cursos]
 curso: "Docker"
 fonte: "Curso Docker"
 arquivo: "Cursos/Docker/netflix/netflix/docker-compose.yml"

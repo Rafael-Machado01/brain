@@ -340,4 +340,4 @@ export async function updateUserProfile(
 - [ ] Revisão após 1 semana
 
 ## Links relacionados
-[[[Verificar se esta logado hook]]] [[EdgeStore - Armazenamento de imagens online]] [[ImagePreviewComponent]] 
+[[Verificar se esta logado hook]] [[EdgeStore - Armazenamento de imagens online]] [[ImagePreviewComponent]]
