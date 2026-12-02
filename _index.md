@@ -45,9 +45,9 @@ Meu vault de conhecimento pessoal.
 
 ## Projetos
 
-| Projeto                       | Status     |                                              |
-| ----------------------------- | ---------- | -------------------------------------------- |
-| [[projects/dev-sync/CHANGELOG\|dev-sync]] | Em desenvolvimento — Next.js + Prisma + Auth |
+| Projeto | Status |
+| ------- | ------ |
+| [[Cursos/NextJs/dev-sync/_index\|dev-sync]] | Em desenvolvimento — Next.js + Prisma + Auth |
 
 ---
 

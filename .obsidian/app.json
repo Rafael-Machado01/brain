@@ -16,5 +16,12 @@
   "showFrontmatterTitle": true,
   "alwaysUpdateLinks": true,
   "promptDelete": false,
-  "trashOption": "local"
+  "trashOption": "local",
+  "userIgnoreFilters": [
+    "/(^|\\/)(node_modules|\\.next|\\.agents|\\.claude|\\.windsurf|__MACOSX)(\\/|$)/",
+    "/(^|\\/)wwwroot\\/lib(\\/|$)/",
+    "/(^|\\/)(nextjs-dashboard|shop-app)(\\/|$)/",
+    "/^Cursos\\/Docker\\/(app|netflix)\\//",
+    "/^Cursos\\/Udemy\\/Next\\/(auth|data-fetching|estilos|introducao)\\//"
+  ]
 }

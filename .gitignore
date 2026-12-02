@@ -12,3 +12,12 @@ obj/
 *.dll
 *.pdb
 .trash/
+
+# Estado local do Obsidian (não versionar)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Metadados do macOS
+.DS_Store
+__MACOSX/
+._*
