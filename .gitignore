@@ -21,3 +21,8 @@ obj/
 .DS_Store
 __MACOSX/
 ._*
+
+# Artefatos de build/exportação
+*.tar
+*.tar.gz
+*.tgz

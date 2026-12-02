@@ -1,163 +1,180 @@
 # Brain
 
-Vault de conhecimento pessoal no [Obsidian](https://obsidian.md). Estrutura organizada para estudos de Análise e Desenvolvimento de Sistemas, cursos online e leitura de livros.
+Vault pessoal de estudos no [Obsidian](https://obsidian.md): faculdade, cursos online, livros e ferramentas.
+
+## Comece por aqui
+
+| Área | Índice |
+| --- | --- |
+| Home / painel | `_index.md` |
+| Faculdade — ADS | `Analise Desenvolvimento de Sistemas/_index.md` |
+| Cursos | `Cursos/_index.md` |
+| Livros | `Livros/_index.md` |
+| Ferramentas | `Ferramentas/_index.md` |
+| YouTube | `Youtube/_index.md` |
+| Projetos | `projects/_index.md` |
+
+A home também usa um bloco `base` para listar as features com `dominado: false`.
 
 ## Estrutura
 
-```
+```text
 brain/
-├── _index.md                              ← Home page do vault
-├── Templates/                             ← Modelos para novas notas
+├── _index.md                              ← home e painel de revisão
+├── ideia.md                               ← backlog de ideias de notas
+├── Templates/                             ← modelos de nota
 │   ├── aula.md
+│   ├── feature.md
+│   ├── projeto.md
 │   ├── livro.md
-│   ├── daily.md
-│   └── projeto.md
-├── Livros/                                ← Estudo de livros
-│   ├── _index.md                          ← Índice da seção
-│   ├── Atual/                             ← Livros em andamento
-│   ├── Concluidos/                        ← Livros finalizados
-│   └── Fila/                              ← Fila de leitura
-├── Analise Desenvolvimento de Sistemas/   ← Anotações da faculdade
+│   └── daily.md
+├── Analise Desenvolvimento de Sistemas/   ← faculdade
+│   ├── _index.md
 │   ├── Algoritmo/
 │   ├── Banco de Dados/
-│   ├── Linguagem/
-│   ├── Matematica/
-│   ├── Lógica/
 │   ├── Computação/
+│   ├── Estatística/
 │   ├── Gestão de Projetos/
-│   └── Estatística/
-├── Cursos/                                  ← Cursos online
+│   ├── Linguagem/
+│   ├── Lógica/
+│   ├── Matematica/
+│   └── TCC/
+├── Cursos/                                ← cursos online
+│   ├── _index.md
+│   ├── Docker/
+│   ├── Laravel/
 │   ├── NextJs/
 │   ├── TipsCode/
 │   ├── Udemy/
 │   └── Vercel/
-├── Youtube/                                 ← Anotações de vídeos
-└── projects/                              ← Projetos pessoais
+├── Ferramentas/                           ← configuração e uso de ferramentas
+│   ├── _index.md
+│   ├── Linux/
+│   ├── OpenCode/
+│   └── Zed/
+├── Livros/
+│   ├── _index.md
+│   ├── Atual/
+│   ├── Concluidos/
+│   └── Fila/
+├── Youtube/
+│   ├── _index.md
+│   └── Construindo Software do zero - Serie/
+└── projects/
+    ├── _index.md
+    └── TakeTwo.md
 ```
 
-## Como usar
+Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo.
 
-### Configuração inicial (Obsidian)
+## Como adicionar uma nota
 
-1. Abra o vault no Obsidian
-2. Vá em **Configurações → Core plugins → Templates** → ative se não estiver
-3. Vá em **Configurações → Templates** → defina a pasta como `Templates/`
-4. Vá em **Core plugins → Daily Notes** → ative
-5. Vá em **Configurações → Daily Notes** → defina a pasta como `` (raiz) ou crie uma pasta `Diario/`
+1. Escolha a pasta da área.
+2. Abra a paleta de comandos (`Ctrl+P`) e selecione **Templates: Insert template**.
+3. Escolha o template adequado.
+4. Preencha o frontmatter e escreva com suas palavras.
+5. Adicione o link no `_index.md` da área (ou no índice do curso/projeto).
 
-### Criando notas de aula
+### Templates
 
-1. Pressione `Ctrl+P` → "Templates: Insert template"
-2. Escolha o template `aula`
-3. Preencha o frontmatter:
-   ```yaml
-   ---
-   tags: [aula, algoritmo, codigo]
-   disciplina: "Algoritmo"
-   tipo: aula
-   ---
-   ```
-4. Salve o arquivo na pasta da disciplina, ex: `Analise Desenvolvimento de Sistemas/Algoritmo/Aulas/`
+| Template | Para que serve |
+| --- | --- |
+| `aula` | Aula da faculdade: resumo, conceitos-chave, código e autoavaliação |
+| `feature` | Feature de projeto: lógica, onde está no código e checklist de revisão |
+| `projeto` | Visão geral de projeto, tecnologias, estrutura e TODO |
+| `livro` | Leitura: progresso, capítulos, insights e avaliação |
+| `daily` | Diário de estudos: o que estudou, tarefas, dúvidas e próximo passo |
 
-### Criando notas de livros
+## Frontmatter
 
-1. Crie uma nova nota em `Livros/Atual/`
-2. Insira o template `livro` (`Ctrl+P` → "Templates: Insert template")
-3. Preencha o frontmatter:
-   ```yaml
-   ---
-   tags: [livro]
-   autor: "Robert C. Martin"
-   titulo: "Código Limpo"
-   status: lendo
-   progresso: 30
-   rating: 5
-   data_inicio: "2026-08-17"
-   data_fim: ""
-   tipo: livro
-   ---
-   ```
-4. Adicione resumos por capítulo e insights com callouts:
-   ```markdown
-   ### Capítulo 1 — Um Código Imprimível
-
-   > [!tip] Ideia-chave
-   > Um código limpo é lido muito mais vezes do que é escrito.
-
-   ## Notas e insights
-   - Seção de código com exemplos
-   - Princípios de nomenclatura
-   ```
-5. Ao terminar, mova para `Livros/Concluidos/` e atualize o `status: concluido`
-
-### Status possíveis para livros
-
-| Status | Significado |
-|--------|-------------|
-| `fila` | Ainda não começou |
-| `lendo` | Em andamento |
-| `pausado` | Temporariamente parado |
-| `concluido` | Finalizado |
-
-### Usando links internos (wikilinks)
-
-O Obsidian usa `[[nome da nota]]` para criar links:
-
-```markdown
-Veja mais em [[Variáveis]]
-Conceito relacionado: [[Encapsulamento]]
-```
-
-Para link com texto customizado:
-
-```markdown
-[[Variáveis|Variáveis em C++]]
-```
-
-### Usando tags
-
-Tags são definidas no frontmatter ou inline:
+### Aula
 
 ```yaml
+---
 tags: [aula, algoritmo, codigo]
+disciplina: "Algoritmo"
+fonte: ""
+data: 2026-12-02
+tipo: aula
+---
 ```
 
-Ou no corpo do texto:
+### Feature
 
-```markdown
-Estudei #algoritmo hoje
+```yaml
+---
+tags: [projeto, feature]
+projeto: dev-sync
+arquivo: actions.tsx
+nivel: intermediario
+dominado: false
+tipo: feature
+---
 ```
 
-### Buscando notas
+Use `dominado: true` somente quando conseguir explicar a lógica sem olhar o código.
 
-- `Ctrl+P` → "Open quick switcher" → digite o nome da nota
-- `Ctrl+Shift+F` → busca global no vault
-- Clique em "Tags" no painel lateral para ver todas as tags
+### Livro
 
-### Graph View
+```yaml
+---
+tags: [livro]
+autor: "Robert Greene"
+titulo: "As 48 leis do poder"
+status: lendo
+progresso: 56
+rating: 0
+data_inicio: 2026-08-27
+data_fim: ""
+tipo: livro
+---
+```
 
-Clique no ícone de grafo no painel esquerdo para ver as conexões entre todas as notas. Filtrado por tag para ver apenas uma disciplina.
+Status possíveis: `fila`, `lendo`, `pausado`, `concluido`.
 
 ## Tags
 
 | Tag | Uso |
-|-----|-----|
+| --- | --- |
 | `#aula` | Notas de aula da faculdade |
-| `#livro` | Notas de leitura de livros |
+| `#curso` | Conteúdo de cursos online |
 | `#exercicio` | Exercícios práticos |
 | `#projeto` | Documentação de projetos |
-| `#resumo` | Resumos e revisões |
+| `#feature` | Features de projetos |
+| `#livro` | Notas de leitura |
+| `#index` | Mapas de conteúdo e índices |
 | `#codigo` | Notas com exemplos de código |
-| `#faculdade` | Conteúdo da faculdade |
-| `#curso` | Conteúdo de cursos online |
-| `#diario` | Diário de estudos |
+| `#revisao` | Resumos e revisões |
 
-## Templates
+As tags de tecnologia (`react`, `nextjs`, `sql`, `docker`, `poo`, `algoritmo`, etc.) complementam as tags de tipo.
 
-| Template | Para que serve |
-|----------|---------------|
-| `aula` | Notas de aula com resumo, conceitos-chave e código |
-| `livro` | Notas de livro com progresso, capítulos e insights |
-| `daily` | Diário de estudos com tarefas e reflexões |
-| `projeto` | Documentação de projetos com TODO list |
-| `feature` | Lógicas de features de projetos, com checklist de revisão |
+## Configuração do Obsidian
+
+- **Templates:** pasta `Templates/`.
+- **Daily notes:** pasta raiz (`/`).
+- **Bases:** plugin ativado; a home usa um bloco `base` para listar features pendentes.
+- **Arquivos ignorados:** `userIgnoreFilters` em `.obsidian/app.json` esconde do Search e do Graph View:
+  - `node_modules`, `.next`, `.agents`, `.claude`, `.windsurf`, `__MACOSX`
+  - `wwwroot/lib`
+  - `nextjs-dashboard`, `shop-app`
+  - `Cursos/Docker/{app,netflix}`
+  - `Cursos/Udemy/Next/{auth,data-fetching,estilos,introducao}`
+- **Estado local:** `.obsidian/workspace.json` não é versionado.
+
+## Git e arquivos grandes
+
+- `Cursos/Docker/app/app/app.tar` é um artefato de build/exportação e não é mais rastreado; o arquivo continua no disco local.
+- PDFs de materiais de estudo são versionados de propósito.
+- O histórico antigo ainda contém blobs grandes. Limpar isso exige reescrever o histórico (`git filter-repo`) e fazer force-push — operação destrutiva que não é feita automaticamente.
+- Não versione `.obsidian/workspace.json`, `__MACOSX/`, `._*`, `node_modules/` ou `.next/`.
+
+## Manutenção
+
+- Use a home para ver as features pendentes de revisão.
+- Atualize o `_index.md` da área ao criar notas importantes.
+- Ao concluir um livro, mova a nota para `Livros/Concluidos/` e atualize o status.
+- Prefira wikilinks; use o caminho completo quando o nome da nota não for único.
+
+## Licença
+
+Veja [LICENSE](LICENSE).
