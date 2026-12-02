@@ -57,7 +57,7 @@ npx prisma format para formatação na identação
 npx prisma migrate dev
 ```
 
-A migration gera um SQL versionado em `prisma/migrations/` e aplica no banco. Os campos `accounts`, `sessions` e `Authenticator` são os modelos do Auth.js ([[AuthJs/Instalação|Instalação]]) ligados ao User por relação.
+A migration gera um SQL versionado em `prisma/migrations/` e aplica no banco. Os campos `accounts`, `sessions` e `Authenticator` são os modelos do Auth.js ([[Cursos/NextJs/AuthJs/Instalação do Auth.js|Instalação]]) ligados ao User por relação.
 
 
 ![[Pasted image 20260826202948.png]]
@@ -128,4 +128,4 @@ pnpm primsa format // comando para formatar o schema no modo prisma
 
 ## Links relacionados
 
-[[Prisma/Instalação|Instalação]]
+[[Cursos/NextJs/Prisma/Instalação do Prisma|Instalação]]

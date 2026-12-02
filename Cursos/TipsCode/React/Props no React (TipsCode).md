@@ -4,7 +4,7 @@ tipo: curso
 fonte: "TipsCode"
 ---
 
-# Props no React
+# Props no React (TipsCode)
 
 Props são propriedades podemos setar ou deixar dinamico.
 
@@ -53,3 +53,8 @@ export default data;
 ````
 
 Gg!
+
+## Relacionado
+
+- [[Cursos/Vercel/React Foundations/Props no React (Vercel)|Props no React (Vercel)]]
+- [[Cursos/TipsCode/React/Spread Operator (TipsCode)|Spread Operator (TipsCode)]]

@@ -24,3 +24,8 @@ tipo: livro
 
 ## Conceitos aplicáveis ao vault
 
+## Autoavaliação
+
+- [ ] Consigo resumir o livro em 3 frases.
+- [ ] Sei citar 3 ideias que mudaram minha forma de trabalhar.
+- [ ] Apliquei pelo menos uma ideia em um projeto.

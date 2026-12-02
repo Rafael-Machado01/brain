@@ -51,4 +51,4 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
 
 ## Links relacionados
 
-[[Cursos/NextJs/AuthJs/Instalação]]
+[[Cursos/NextJs/AuthJs/Instalação do Auth.js|Instalação do Auth.js]]

@@ -4,7 +4,7 @@ tipo: curso
 fonte: "Vercel"
 ---
 
-# Props
+# Props no React (Vercel)
 
 No exemplo de [[Components]] se usarmos o mesmo componente duas vezes, ele exibirá o mesmo conteúdo.
 
@@ -50,6 +50,11 @@ function Header({ title }) {
   return <h1>{`Cool ${title}`}</h1>;
 }
 ```
+
+## Relacionado
+
+- [[Cursos/TipsCode/React/Props no React (TipsCode)|Props no React (TipsCode)]]
+- [[Cursos/Vercel/React Foundations/Spread Operator (Vercel)|Spread Operator (Vercel)]]
 
 
 

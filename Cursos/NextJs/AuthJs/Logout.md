@@ -39,4 +39,4 @@ Deve usar [[Renderização ternária]] para aparecer quando estiver logado.
 
 ## Links relacionados
 
-[[Provider Google]] [[Provider GitHub]] [[Cursos/NextJs/Prisma/Instalação|Instalação]] [[Verificar se esta logado hook]] [[Renderização ternária]]
+[[Provider Google]] [[Provider GitHub]] [[Cursos/NextJs/Prisma/Instalação do Prisma|Instalação do Prisma]] [[Verificar se esta logado hook]] [[Renderização ternária]]

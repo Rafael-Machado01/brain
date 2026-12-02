@@ -4,6 +4,8 @@ projeto: ""
 arquivo: ""
 nivel: simples
 dominado: false
+status: rascunho
+revisar_em: ""
 data: "{{date}}"
 tipo: feature
 ---
@@ -22,6 +24,10 @@ tipo: feature
 
 - `app/`
 
+## Como validar
+
+<!-- Teste manual, comando ou cenário que prova que funciona. -->
+
 ## Pegadinhas que me confundiram
 
 -
@@ -30,7 +36,7 @@ tipo: feature
 
 - [ ] Sei explicar sem olhar o código
 - [ ] Sei reescrever do zero
+- [ ] Sei o que quebra se eu remover essa parte
 - [ ] Revisão após 1 semana
 
 ## Links relacionados
-

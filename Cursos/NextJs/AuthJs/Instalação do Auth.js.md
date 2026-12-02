@@ -10,7 +10,7 @@ data: 2026-08-18
 tipo: feature
 ---
 
-# Instalação
+# Instalação do Auth.js
 
 ## O que essa feature faz
 
@@ -69,4 +69,5 @@ export const { GET, POST } = handlers
 
 ## Links relacionados
 
-[[Prisma/Schemas|Schemas]]
+- [[Cursos/NextJs/Prisma/Schemas|Schemas]]
+- [[Cursos/NextJs/Prisma/Instalação do Prisma|Instalação do Prisma]]

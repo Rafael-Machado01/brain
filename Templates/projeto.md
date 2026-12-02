@@ -2,6 +2,7 @@
 tags: [projeto]
 projeto: ""
 status: em andamento
+revisar_em: ""
 data: "{{date}}"
 tipo: projeto
 ---
@@ -16,9 +17,14 @@ tipo: projeto
 
 ## Funcionalidades
 
+## Como rodar / validar
+
+```bash
+
+```
+
 ## TODO
 
 - [ ] 
 
 ## Notas
-

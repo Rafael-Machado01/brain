@@ -10,7 +10,7 @@ data: 2026-08-18
 tipo: feature
 ---
 
-# Instalação
+# Instalação do Prisma
 
 ## O que essa feature faz
 
@@ -94,4 +94,5 @@ export default defineConfig({
 
 ## Links relacionados
 
-[[Prisma/Schemas|Schemas]]
+- [[Cursos/NextJs/Prisma/Schemas|Schemas]]
+- [[Cursos/NextJs/AuthJs/Instalação do Auth.js|Instalação do Auth.js]]

@@ -14,5 +14,12 @@ tipo: diario
 
 ## Reflexões
 
-## Links do dia
+## Dúvidas
 
+-
+
+## Próximo passo
+
+- [ ] 
+
+## Links do dia

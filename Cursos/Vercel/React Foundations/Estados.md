@@ -48,6 +48,6 @@ Sendo assim podemos usar as funções do use state e já mostrar para o usuário
 ````
 
 
-**Nota:** Ao contrário dos [[Props]] que são passados para os componentes como o primeiro parâmetro de função, o estado é iniciado e armazenado dentro de um componente. Você pode passar as informações do estado para os componentes infantis como [[Props]], mas a lógica para atualizar o estado deve ser mantida dentro do componente onde o estado foi criado inicialmente.
+**Nota:** Ao contrário dos [[Props no React (Vercel)|Props]] que são passados para os componentes como o primeiro parâmetro de função, o estado é iniciado e armazenado dentro de um componente. Você pode passar as informações do estado para os componentes infantis como [[Props no React (Vercel)|Props]], mas a lógica para atualizar o estado deve ser mantida dentro do componente onde o estado foi criado inicialmente.
 
-Os [[Props]]    o informações somente de leitura que são passadas para componentes. Estado são informações que podem mudar ao longo do tempo, geralmente desencadeadas pela interação do usuário.
+Os [[Props no React (Vercel)|Props]]    o informações somente de leitura que são passadas para componentes. Estado são informações que podem mudar ao longo do tempo, geralmente desencadeadas pela interação do usuário.

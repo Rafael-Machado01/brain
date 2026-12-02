@@ -26,9 +26,9 @@ Meu vault de conhecimento pessoal.
 
 | Curso                                       | Notas                        |                                                                                                                               |
 | ------------------------------------------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| [[Cursos/TipsCode/React/Props\|TipsCode — React]] | [[Props]], [[useState]], [[Spread]], [[Destruction]] |
+| [[Cursos/TipsCode/React/Props no React (TipsCode)\|TipsCode — React]] | [[Props no React (TipsCode)\|Props]], [[useState]], [[Spread Operator (TipsCode)\|Spread]], [[Destruction]] |
 | [[Cursos/TipsCode/JavaScript/Arrow Function\|TipsCode — JavaScript]] | [[Arrow Function]], [[Função Map]], [[Função Filter]] |
-| [[Cursos/Vercel/React Foundations/React\|Vercel — React Foundations]] | [[React]], [[Components]], [[Props]], [[NextJS]] |
+| [[Cursos/Vercel/React Foundations/React\|Vercel — React Foundations]] | [[React]], [[Components]], [[Props no React (Vercel)\|Props]], [[NextJS]] |
 | [[Cursos/Vercel/App Router/Layout\|Vercel — App Router]] | [[Layout]], [[Roteador]], [[Link]], [[Image]] |
 | [[Cursos/NextJs/Componente Reutilizável\|NextJs — Features dev-sync]] | [[Componente Reutilizável]], [[FlashMessage Component]], [[ImagePreviewComponent]], [[Renderização ternária]], [[Constantes]] |
 | [[Cursos/Docker/_index\|Docker]] | [[Dockerfile - Seção de imagens]], [[Docker Compose - stack Netflix]], [[Docker - erros de build e push]] |
