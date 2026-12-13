@@ -105,7 +105,15 @@ tipo: index
 
 - [[Cursos/Laravel/notes/README|Projeto Laravel base]]
 
+## Engenharia Prompt
+
+- [[Cursos/Engenharia Prompt/_index|Índice de Engenharia Prompt]]
+
+## Gestão de Tempo
+
+- [[Cursos/Gestão de Tempo/_index|Índice de Gestão de Tempo]]
+
 ## Notas
 
 - Os projetos em `Cursos/Udemy/Next/` são scaffolds de curso e estão ocultos do grafo pelas regras de `userIgnoreFilters`.
-- Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Vercel/*/nextjs-dashboard` e `Cursos/TipsCode/shop-app` contêm código de exemplo, não notas.
+- Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Vercel/*/nextjs-dashboard`, `Cursos/TipsCode/shop-app` e `Cursos/FastApi` contêm código de exemplo, não notas.

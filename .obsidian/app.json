@@ -6,7 +6,7 @@
   "readableLineLength": true,
   "defaultViewMode": "preview",
   "livePreview": true,
-  "attachmentFolderPath": "",
+  "attachmentFolderPath": "Anexos",
   "newFileLocation": "current",
   "newLinkFormat": "shortest",
   "useMarkdownLinks": false,
@@ -22,6 +22,7 @@
     "/(^|\\/)wwwroot\\/lib(\\/|$)/",
     "/(^|\\/)(nextjs-dashboard|shop-app)(\\/|$)/",
     "/^Cursos\\/Docker\\/(app|netflix)\\//",
+    "/^Cursos\\/FastApi\\/(venv|__pycache__)\\//",
     "/^Cursos\\/Udemy\\/Next\\/(auth|data-fetching|estilos|introducao)\\//"
   ]
 }

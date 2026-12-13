@@ -54,4 +54,4 @@ views:
 - **Tags:** `aula`, `curso`, `exercicio`, `projeto`, `feature`, `livro`, `index`, além da tecnologia (`react`, `nextjs`, `sql`, `docker`).
 - **Frontmatter:** `tipo` define a natureza da nota; `dominado` e `nivel` são usados nas features.
 - **Links:** prefira wikilinks; use o caminho completo quando o nome da nota não for único.
-- **Binários:** PDFs e imagens ficam junto das notas; artefatos de build não são versionados.
+- **Binários:** novos anexos vão para `Anexos/`; artefatos de build não são versionados.

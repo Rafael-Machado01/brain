@@ -21,6 +21,7 @@ A home também usa um bloco `base` para listar as features com `dominado: false`
 ```text
 brain/
 ├── _index.md                              ← home e painel de revisão
+├── Anexos/                                ← imagens e PDFs anexados às notas
 ├── ideia.md                               ← backlog de ideias de notas
 ├── Templates/                             ← modelos de nota
 │   ├── aula.md
@@ -42,6 +43,9 @@ brain/
 ├── Cursos/                                ← cursos online
 │   ├── _index.md
 │   ├── Docker/
+│   ├── Engenharia Prompt/
+│   ├── FastApi/
+│   ├── Gestão de Tempo/
 │   ├── Laravel/
 │   ├── NextJs/
 │   ├── TipsCode/
@@ -65,7 +69,7 @@ brain/
     └── TakeTwo.md
 ```
 
-Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo.
+Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/FastApi`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo.
 
 ## Como adicionar uma nota
 
@@ -151,6 +155,7 @@ As tags de tecnologia (`react`, `nextjs`, `sql`, `docker`, `poo`, `algoritmo`, e
 ## Configuração do Obsidian
 
 - **Templates:** pasta `Templates/`.
+- **Anexos:** pasta global `Anexos/` (`attachmentFolderPath`).
 - **Daily notes:** pasta raiz (`/`).
 - **Bases:** plugin ativado; a home usa um bloco `base` para listar features pendentes.
 - **Arquivos ignorados:** `userIgnoreFilters` em `.obsidian/app.json` esconde do Search e do Graph View:
@@ -158,6 +163,7 @@ As tags de tecnologia (`react`, `nextjs`, `sql`, `docker`, `poo`, `algoritmo`, e
   - `wwwroot/lib`
   - `nextjs-dashboard`, `shop-app`
   - `Cursos/Docker/{app,netflix}`
+  - `Cursos/FastApi/{venv,__pycache__}`
   - `Cursos/Udemy/Next/{auth,data-fetching,estilos,introducao}`
 - **Estado local:** `.obsidian/workspace.json` não é versionado.
 
