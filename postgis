@@ -1,0 +1,192 @@
+
+CÓDIGO DO CODESHARE: aVbrx8
+
+DRIVE COM A BASE DE DADOS:
+https://drive.google.com/file/d/1Zu2AQW4OBxGYm5yPRaw7kAExZMT_je6a/view?usp=sharing
+
+VARIAVEL DE AMBIENTE:
+POSTGRES_PASSWORD 
+
+nome: (o que preferir)
+host: localhost
+porta: (a que foi definida)
+banco de dados: postgres
+
+// usuário e senha:
+
+
+//query area m²
+SELECT nome,
+  round(ST_Area(geom::geography))
+    AS area_m2
+FROM bairros
+ORDER BY area_m2 DESC;
+
+// dist
+
+SELECT round(ST_Distance(
+         a.geom::geography,
+         b.geom::geography)) AS metros
+FROM ubs a, ubs b
+WHERE a.nome = 'PSF Sítio Cardoso'
+  AND b.nome = 'PSF Caranguejo';
+
+// distancia OBS, centro
+
+SELECT nome,
+  round(ST_Distance(geom::geography,
+    ST_SetSRID(ST_MakePoint(-34.9000,
+      -8.0566), 4326)
+    ::geography)) AS metros
+FROM ubs
+ORDER BY metros
+LIMIT 3;
+
+SELECT b.nome AS bairro,
+       count(c.id) AS casas
+FROM bairros b
+JOIN casas c
+  ON ST_Contains(b.geom, c.geom)
+GROUP BY b.nome
+ORDER BY casas DESC;
+
+CÓDIGO DO CODESHARE: aVbrx8
+
+DRIVE COM A BASE DE DADOS:
+https://drive.google.com/file/d/1Zu2AQW4OBxGYm5yPRaw7kAExZMT_je6a/view?usp=sharing
+
+VARIAVEL DE AMBIENTE:
+POSTGRES_PASSWORD 
+
+nome: (o que preferir)
+host: localhost
+porta: (a que foi definida)
+banco de dados: postgres
+
+// usuário e senha:
+
+
+//query area m²
+SELECT nome,
+  round(ST_Area(geom::geography))
+    AS area_m2
+FROM bairros
+ORDER BY area_m2 DESC;
+
+// dist
+
+SELECT round(ST_Distance(
+         a.geom::geography,
+         b.geom::geography)) AS metros
+FROM ubs a, ubs b
+WHERE a.nome = 'PSF Sítio Cardoso'
+  AND b.nome = 'PSF Caranguejo';
+
+// distancia OBS, centro
+
+SELECT nome,
+  round(ST_Distance(geom::geography,
+    ST_SetSRID(ST_MakePoint(-34.9000,
+      -8.0566), 4326)
+    ::geography)) AS metros
+FROM ubs
+ORDER BY metros
+LIMIT 3;
+
+SELECT b.nome AS bairro,
+       count(c.id) AS casas
+FROM bairros b
+JOIN casas c
+  ON ST_Contains(b.geom, c.geom)
+GROUP BY b.nome
+ORDER BY casas DESC;
+
+
+UBS:
+
+SELECT b.nome AS bairro, count(u.id) AS ubs
+FROM bairros b
+LEFT JOIN ubs u
+  ON ST_Contains(b.geom, u.geom)
+GROUP BY b.nome
+ORDER BY ubs DESC;
+
+// CRIAR TABELA DE CASAS DESCOBERTAS
+
+CREATE TABLE casas_descobertas AS
+SELECT c.* FROM casas c
+WHERE NOT EXISTS (
+  SELECT 1 FROM ubs u
+  WHERE ST_DWithin(c.geom::geography,
+                   u.geom::geography, 500)
+);
+
+// QUERY ADIÇÃO CANDIDATOS A UBS
+
+CREATE TABLE candidatos (
+  letra text,
+  geom  geometry(Point, 4326)
+);
+INSERT INTO candidatos (letra, geom) VALUES
+  ('A', ST_SetSRID(ST_MakePoint(-34.9023, -8.0564), 4326)),
+  ('B', ST_SetSRID(ST_MakePoint(-34.8969, -8.0644), 4326)),
+  ('C', ST_SetSRID(ST_MakePoint(-34.9052, -8.0613), 4326)),
+  ('D', ST_SetSRID(ST_MakePoint(-34.9088, -8.0571), 4326)),
+  ('E', ST_SetSRID(ST_MakePoint(-34.8969, -8.0621), 4326));
+
+
+SELECT k.letra,
+  (SELECT b.nome FROM bairros b WHERE ST_Contains(b.geom, k.geom)) AS bairro,
+  (SELECT round(min(ST_Distance(k.geom::geography, u.geom::geography))) FROM ubs u)
+    AS ubs_mais_proxima_m,
+  (SELECT count(*) FROM casas_descobertas d
+    WHERE ST_DWithin(k.geom::geography, d.geom::geography, 500)) AS casas_novas
+FROM candidatos k
+ORDER BY casas_novas DESC;
+
+usuario: postgres
+senha: (a que foi definida)
+UBS:
+
+SELECT b.nome AS bairro, count(u.id) AS ubs
+FROM bairros b
+LEFT JOIN ubs u
+  ON ST_Contains(b.geom, u.geom)
+GROUP BY b.nome
+ORDER BY ubs DESC;
+
+// CRIAR TABELA DE CASAS DESCOBERTAS
+
+CREATE TABLE casas_descobertas AS
+SELECT c.* FROM casas c
+WHERE NOT EXISTS (
+  SELECT 1 FROM ubs u
+  WHERE ST_DWithin(c.geom::geography,
+                   u.geom::geography, 500)
+);
+
+// QUERY ADIÇÃO CANDIDATOS A UBS
+
+CREATE TABLE candidatos (
+  letra text,
+  geom  geometry(Point, 4326)
+);
+INSERT INTO candidatos (letra, geom) VALUES
+  ('A', ST_SetSRID(ST_MakePoint(-34.9023, -8.0564), 4326)),
+  ('B', ST_SetSRID(ST_MakePoint(-34.8969, -8.0644), 4326)),
+  ('C', ST_SetSRID(ST_MakePoint(-34.9052, -8.0613), 4326)),
+  ('D', ST_SetSRID(ST_MakePoint(-34.9088, -8.0571), 4326)),
+  ('E', ST_SetSRID(ST_MakePoint(-34.8969, -8.0621), 4326));
+
+
+SELECT k.letra,
+  (SELECT b.nome FROM bairros b WHERE ST_Contains(b.geom, k.geom)) AS bairro,
+  (SELECT round(min(ST_Distance(k.geom::geography, u.geom::geography))) FROM ubs u)
+    AS ubs_mais_proxima_m,
+  (SELECT count(*) FROM casas_descobertas d
+    WHERE ST_DWithin(k.geom::geography, d.geom::geography, 500)) AS casas_novas
+FROM candidatos k
+ORDER BY casas_novas DESC;
+
+usuario: postgres
+senha: (a que foi definida)
