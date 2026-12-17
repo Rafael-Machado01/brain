@@ -5,7 +5,7 @@ tipo: index
 
 # Solyd
 
-Índice dos conteúdos de Linux, Python, Redes e Criptografia do curso Solyd.
+Índice dos conteúdos de Linux, Python, Redes, Criptografia e RCON do curso Solyd.
 
 ## Linux
 
@@ -32,9 +32,27 @@ tipo: index
 - [[BruteForce]]
 - [[Bruteforce em Forms]]
 
+## RCON
+
+- [[Cursos/Solyd/RCON/_index|RCON — índice]]
+- [[AMASS]]
+- [[DNS Reverse]]
+- [[Emails]]
+- [[Google Hacking]]
+- [[NetCat - Capturando banners]]
+- [[Nmap]]
+- [[Shodan]]
+- [[The Harvester]]
+- [[Vazamentos]]
+- [[WAF IDS IPS]]
+- [[Wayback Machine]]
+- [[WhoIs]]
+- [[ZoneTransfer]]
+
 ## Organização
 
 - `Linux/` — notas e scripts de shell.
 - `Python/` — módulos do curso: `Fundamentos/`, `01-Agenda/`, `02-Pokemon/`, `03-Api/`, `04-Caller/` e `05-Bot_Bitcoin/`.
 - `Redes/` — notas de protocolos, comandos (`nc`, `ncat`, `ngrok`, `socat`) e scripts de socket.
 - `Criptografia/` — notas de força bruta e arquivos de apoio.
+- `RCON/` — notas de reconhecimento (DNS, OSINT, Nmap, WAF) e arquivos de apoio.

@@ -1,0 +1,6 @@
+mail
+admin
+advanced
+painel
+dashboard
+mysql

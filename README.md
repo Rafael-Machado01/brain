@@ -48,7 +48,7 @@ brain/
 │   ├── Gestão de Tempo/
 │   ├── Laravel/
 │   ├── NextJs/
-│   ├── Solyd/                              ← Linux, Python, Redes e Criptografia
+│   ├── Solyd/                              ← Linux, Python, Redes, Criptografia e RCON
 │   ├── TipsCode/
 │   ├── Udemy/
 │   └── Vercel/
@@ -70,7 +70,7 @@ brain/
     └── TakeTwo.md
 ```
 
-Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/FastApi`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv` e `Redes/client_ssh`) não são conteúdo de estudo. Em `Cursos/Solyd/Criptografia`, `rockyou.txt` e `passwords.txt` ficam apenas no disco local e são ignorados pelo Git.
+Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/FastApi`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv` e `Redes/client_ssh`) não são conteúdo de estudo. Em `Cursos/Solyd/Criptografia`, `rockyou.txt` e `passwords.txt` ficam apenas no disco local e são ignorados pelo Git. Em `Cursos/Solyd/RCON`, as saídas de ferramentas em `pentest-bancocn/` são textos pequenos de laboratório e são versionadas; dados pessoais de WHOIS foram omitidos de `WhoIs.md`.
 
 ## Como adicionar uma nota
 
