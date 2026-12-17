@@ -17,6 +17,7 @@ Notas de configuração e uso de ferramentas do dia a dia.
 - [[Instalar MCPS]]
 - [[Install agents.md global]]
 - [[Ferramentas/OpenCode/AGENTS.md|AGENTS.md global]]
+- [[Ferramentas/OpenCode/backups/opencode-config-backup-20261214-062817.txt|Backup da configuração — 2026-12-14]]
 
 ## Zed
 

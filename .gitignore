@@ -27,3 +27,6 @@ __MACOSX/
 *.tar
 *.tar.gz
 *.tgz
+
+# Save gerado pelo jogo Pokemon (pickle)
+Cursos/Solyd/Python/02-Pokemon/database.db

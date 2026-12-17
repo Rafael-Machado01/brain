@@ -48,6 +48,7 @@ brain/
 │   ├── Gestão de Tempo/
 │   ├── Laravel/
 │   ├── NextJs/
+│   ├── Solyd/                              ← Linux e Python
 │   ├── TipsCode/
 │   ├── Udemy/
 │   └── Vercel/
@@ -69,7 +70,7 @@ brain/
     └── TakeTwo.md
 ```
 
-Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/FastApi`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo.
+Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/FastApi`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv`) não são conteúdo de estudo.
 
 ## Como adicionar uma nota
 
@@ -165,6 +166,7 @@ As tags de tecnologia (`react`, `nextjs`, `sql`, `docker`, `poo`, `algoritmo`, e
   - `Cursos/Docker/{app,netflix}`
   - `Cursos/FastApi/{venv,__pycache__}`
   - `Cursos/Udemy/Next/{auth,data-fetching,estilos,introducao}`
+  - `Cursos/Solyd/.venv` e `Cursos/Solyd/Python/{03-Api/api,04-Caller,05-Bot_Bitcoin}/{bin,lib,include}`
 - **Estado local:** `.obsidian/workspace.json` não é versionado.
 
 ## Git e arquivos grandes

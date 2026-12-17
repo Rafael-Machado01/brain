@@ -92,6 +92,19 @@ tipo: index
 - [[Cursos/TipsCode/Python/mod2/pendas|PEMDAS]]
 - [[Cursos/TipsCode/mongo-db/CRUD|CRUD — MongoDB]]
 
+## Solyd
+
+- [[Cursos/Solyd/_index|Índice do Solyd]]
+- [[CronJobs]]
+- [[ShellScript]]
+- [[Estruturas de Dados em Python]]
+- [[Tratamento de Exceções em Python]]
+- [[Agenda de Contatos]]
+- [[POO em Python — Pokemon]]
+- [[Consumo de API com requests]]
+- [[Web Scraping com BeautifulSoup]]
+- [[WebSocket — Bot Bitcoin]]
+
 ## Docker
 
 - [[Cursos/Docker/_index|Índice do Docker]]
