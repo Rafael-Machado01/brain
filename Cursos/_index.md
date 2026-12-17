@@ -105,6 +105,22 @@ tipo: index
 - [[Web Scraping com BeautifulSoup]]
 - [[WebSocket — Bot Bitcoin]]
 
+### Redes
+
+- [[Cursos/Solyd/Redes/_index|Redes — índice]]
+- [[Cursos/Solyd/Redes/Introdução|Introdução a Redes]]
+- [[NetCat]]
+- [[NCat]]
+- [[NGROK]]
+- [[SOCAT]]
+- [[Sockets em Python]]
+
+### Criptografia
+
+- [[Cursos/Solyd/Criptografia/_index|Criptografia — índice]]
+- [[BruteForce]]
+- [[Bruteforce em Forms]]
+
 ## Docker
 
 - [[Cursos/Docker/_index|Índice do Docker]]

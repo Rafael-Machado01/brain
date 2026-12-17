@@ -48,7 +48,7 @@ brain/
 │   ├── Gestão de Tempo/
 │   ├── Laravel/
 │   ├── NextJs/
-│   ├── Solyd/                              ← Linux e Python
+│   ├── Solyd/                              ← Linux, Python, Redes e Criptografia
 │   ├── TipsCode/
 │   ├── Udemy/
 │   └── Vercel/
@@ -70,7 +70,7 @@ brain/
     └── TakeTwo.md
 ```
 
-Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/FastApi`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv`) não são conteúdo de estudo.
+Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/FastApi`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv` e `Redes/client_ssh`) não são conteúdo de estudo. Em `Cursos/Solyd/Criptografia`, `rockyou.txt` e `passwords.txt` ficam apenas no disco local e são ignorados pelo Git.
 
 ## Como adicionar uma nota
 
@@ -167,12 +167,14 @@ As tags de tecnologia (`react`, `nextjs`, `sql`, `docker`, `poo`, `algoritmo`, e
   - `Cursos/FastApi/{venv,__pycache__}`
   - `Cursos/Udemy/Next/{auth,data-fetching,estilos,introducao}`
   - `Cursos/Solyd/.venv` e `Cursos/Solyd/Python/{03-Api/api,04-Caller,05-Bot_Bitcoin}/{bin,lib,include}`
+  - `Cursos/Solyd/Criptografia/rockyou.txt`
 - **Estado local:** `.obsidian/workspace.json` não é versionado.
 
 ## Git e arquivos grandes
 
 - `Cursos/Docker/app/app/app.tar` é um artefato de build/exportação e não é mais rastreado; o arquivo continua no disco local.
 - PDFs de materiais de estudo são versionados de propósito.
+- `Cursos/Solyd/Criptografia/rockyou.txt` (wordlist de 134 MB) e `passwords.txt` (credenciais de laboratório) são ignorados pelo Git; o `rockyou.txt` também está oculto no Obsidian.
 - O histórico antigo ainda contém blobs grandes. Limpar isso exige reescrever o histórico (`git filter-repo`) e fazer force-push — operação destrutiva que não é feita automaticamente.
 - Não versione `.obsidian/workspace.json`, `__MACOSX/`, `._*`, `node_modules/` ou `.next/`.
 

@@ -30,3 +30,10 @@ __MACOSX/
 
 # Save gerado pelo jogo Pokemon (pickle)
 Cursos/Solyd/Python/02-Pokemon/database.db
+
+# Wordlist e credenciais de laboratório (não versionar)
+Cursos/Solyd/Criptografia/rockyou.txt
+Cursos/Solyd/Criptografia/passwords.txt
+
+# Ambiente virtual usado nas aulas de Redes
+Cursos/Solyd/Redes/client_ssh/

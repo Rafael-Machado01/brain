@@ -5,7 +5,7 @@ tipo: index
 
 # Solyd
 
-Índice dos conteúdos de Linux e Python do curso Solyd.
+Índice dos conteúdos de Linux, Python, Redes e Criptografia do curso Solyd.
 
 ## Linux
 
@@ -16,7 +16,25 @@ tipo: index
 
 - [[Cursos/Solyd/Python/_index|Python — índice]]
 
+## Redes
+
+- [[Cursos/Solyd/Redes/_index|Redes — índice]]
+- [[Cursos/Solyd/Redes/Introdução|Introdução a Redes]]
+- [[NetCat]]
+- [[NCat]]
+- [[NGROK]]
+- [[SOCAT]]
+- [[Sockets em Python]]
+
+## Criptografia
+
+- [[Cursos/Solyd/Criptografia/_index|Criptografia — índice]]
+- [[BruteForce]]
+- [[Bruteforce em Forms]]
+
 ## Organização
 
 - `Linux/` — notas e scripts de shell.
 - `Python/` — módulos do curso: `Fundamentos/`, `01-Agenda/`, `02-Pokemon/`, `03-Api/`, `04-Caller/` e `05-Bot_Bitcoin/`.
+- `Redes/` — notas de protocolos, comandos (`nc`, `ncat`, `ngrok`, `socat`) e scripts de socket.
+- `Criptografia/` — notas de força bruta e arquivos de apoio.
