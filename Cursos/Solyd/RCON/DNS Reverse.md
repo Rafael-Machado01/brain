@@ -63,8 +63,13 @@ _________________________________________________
 
 O [crt.sh](https://crt.sh) consulta certificados de transparência para descobrir subdomínios de um domínio.
 
+## Amass
+
+<!-- Pendente: adicionar os comandos de enumeração de subdomínios com Amass. -->
+
 ## Links relacionados
 
+- [[DNS Enum com Python e C]]
 - [[WhoIs]]
 - [[ZoneTransfer]]
 - [[Cursos/Solyd/RCON/_index|Índice de RCON]]

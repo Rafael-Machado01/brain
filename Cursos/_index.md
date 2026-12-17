@@ -124,17 +124,14 @@ tipo: index
 ### RCON
 
 - [[Cursos/Solyd/RCON/_index|RCON — índice]]
-- [[AMASS]]
+- [[Coleta OSINT]]
+- [[DNS Enum com Python e C]]
 - [[DNS Reverse]]
-- [[Emails]]
 - [[Google Hacking]]
 - [[NetCat - Capturando banners]]
 - [[Nmap]]
-- [[Shodan]]
-- [[The Harvester]]
-- [[Vazamentos]]
+- [[Scanners de rede]]
 - [[WAF IDS IPS]]
-- [[Wayback Machine]]
 - [[WhoIs]]
 - [[ZoneTransfer]]
 

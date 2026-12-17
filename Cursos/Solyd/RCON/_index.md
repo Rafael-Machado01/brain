@@ -9,31 +9,31 @@ Mapa das notas de reconhecimento (RCON) do curso. As notas registram coleta de i
 
 | Nota | Assunto | Arquivos de apoio |
 | --- | --- | --- |
-| [[AMASS]] | enumeração de subdomínios com Amass | — |
-| [[DNS Reverse]] | DNS reverso, `dig`, `dnsenum` e subdomínios com crt.sh | `dns_scan.sh`, `dns_wordlist.txt` |
+| [[DNS Reverse]] | DNS reverso, `dig`, `dnsenum`, crt.sh e Amass (pendente) | `dns_scan.sh`, `dns_wordlist.txt` |
+| [[DNS Enum com Python e C]] | força bruta de subdomínios em Python e C | `dnsenum.py`, `dnsenum.c`, `dns_wordlist.txt` |
 | [[ZoneTransfer]] | transferência de zona (AXFR) com `dig` | — |
 | [[WhoIs]] | consulta dos dados de registro de um domínio | saídas em `pentest-bancocn/` |
-| [[The Harvester]] | coleta de hosts, IPs e e-mails com `theHarvester` | — |
-| [[Emails]] | descoberta de e-mails com Hunter.io e verificação de vazamentos | imagem em `Anexos/` |
+| [[Coleta OSINT]] | The Harvester, Hunter.io, Have I Been Pwned, Shodan, Vazamentos e Wayback Machine | imagem em `Anexos/` |
 | [[Google Hacking]] | operadores e dorks do Google | — |
-| [[Shodan]] | busca de dispositivos e serviços expostos | — |
-| [[Vazamentos]] | consulta de bases de dados vazadas | — |
-| [[Wayback Machine]] | versões antigas de sites | — |
 | [[WAF IDS IPS]] | detecção de WAF com `wafw00f` e Nmap | saídas em `pentest-bancocn/` |
 | [[Nmap]] | scan de portas, faixas, rede e versões de serviço | — |
 | [[NetCat - Capturando banners]] | banner grabbing e scan de portas com `nc` | — |
+| [[Scanners de rede]] | port scan TCP em Python/C e ICMP fast scan | `port_scan.py`, `port_scan.c`, `icmp_fast_scan.py`, `log1.txt` |
 
 ## Arquivos
 
-- `dns_scan.sh` e `dns_wordlist.txt` — script e lista usados para testar subdomínios de `bancocn.com`.
+- `dns_scan.sh` e `dns_wordlist.txt` — script shell e wordlist usados para testar subdomínios de `bancocn.com`.
+- `dnsenum.py` e `dnsenum.c` — força bruta de subdomínios usando a `dns_wordlist.txt`.
+- `port_scan.py`, `port_scan.c` e `icmp_fast_scan.py` — scanners de portas TCP e de hosts via ICMP.
+- `log1.txt` — saída gerada pelo `icmp_fast_scan.py` (no momento contém `[]`).
 - `pentest-bancocn/` — saídas de `dnsenum`, `wafw00f` e `whois` coletadas durante a aula.
 - `assiscity.com_ips.txt` — arquivo vazio.
 
 ## Observações
 
-- `AMASS.md` ainda está sem conteúdo; a nota foi criada como espaço para os comandos da aula.
 - `bancocn.com` é o alvo de laboratório do curso; os arquivos em `pentest-bancocn/` são saídas dessas ferramentas.
 - Dados pessoais de WHOIS foram omitidos em [[WhoIs]].
+- Os scanners e scripts de enumeração são exemplos de estudo; use apenas em hosts próprios ou redes autorizadas.
 
 ## Links relacionados
 

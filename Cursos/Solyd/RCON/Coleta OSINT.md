@@ -1,10 +1,14 @@
 ---
-tags: [curso, rcon, solyd, osint, theharvester]
+tags: [curso, rcon, solyd, osint]
 tipo: curso
 fonte: "Solyd"
 ---
 
-# The Harvester
+# Coleta OSINT
+
+Ferramentas e fontes públicas para coletar informações sobre domínios, hosts, e-mails e serviços expostos.
+
+## The Harvester
 
 Coleta hosts, IPs, e-mails e nomes usando fontes públicas:
 
@@ -76,8 +80,40 @@ Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
 [!] Missing API key for BuiltWith.
 ```
 
+## Emails
+
+Usar o [Hunter.io](https://hunter.io/) para descobrir os e-mails de cada domínio.
+
+![[Pasted image 20261217151926.png]]
+
+### Identificando e-mails em vazamentos
+
+O [Have I Been Pwned](https://haveibeenpwned.com/) permite verificar se um e-mail apareceu em algum vazamento de dados.
+
+## Shodan
+
+O [Shodan](https://www.shodan.io/) indexa dispositivos e serviços expostos na internet: IPs abertos, câmeras, webcams, servidores HTTP, SSH etc.
+
+Exemplo de busca por câmeras no Brasil:
+
+```text
+https://www.shodan.io/search?query=cam+country%3ABR
+```
+
+O [Censys](https://search.censys.io/) é outra ferramenta para buscas semelhantes.
+
+## Vazamentos
+
+Página com bases de dados vazadas para consulta:
+
+- [Caveira Tech — leaked databases](https://osint.cavementech.com/downloading-leaked-databases)
+
+## Wayback Machine
+
+A [Wayback Machine](https://web.archive.org/) guarda versões antigas de sites. Use para ver como uma página era no passado e procurar dados ou conteúdos que já foram removidos.
+
 ## Links relacionados
 
-- [[Emails]]
-- [[DNS Reverse]]
+- [[Google Hacking]]
+- [[WhoIs]]
 - [[Cursos/Solyd/RCON/_index|Índice de RCON]]
