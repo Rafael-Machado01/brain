@@ -44,7 +44,6 @@ brain/
 │   ├── _index.md
 │   ├── Docker/
 │   ├── Engenharia Prompt/
-│   ├── FastApi/
 │   ├── Gestão de Tempo/
 │   ├── Laravel/
 │   ├── NextJs/
@@ -70,7 +69,7 @@ brain/
     └── TakeTwo.md
 ```
 
-Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/FastApi`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv` e `Redes/client_ssh`) não são conteúdo de estudo. Em `Cursos/Solyd/Criptografia`, `rockyou.txt` e `passwords.txt` ficam apenas no disco local e são ignorados pelo Git. Em `Cursos/Solyd/RCON`, as saídas de ferramentas em `pentest-bancocn/` são textos pequenos de laboratório e são versionadas; dados pessoais de WHOIS foram omitidos de `WhoIs.md`.
+Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv` e `Redes/client_ssh`) não são conteúdo de estudo. Em `Cursos/Solyd/Criptografia`, `rockyou.txt` e `passwords.txt` ficam apenas no disco local e são ignorados pelo Git. Em `Cursos/Solyd/RCON`, as saídas de ferramentas em `pentest-bancocn/` são textos pequenos de laboratório e são versionadas; dados pessoais de WHOIS foram omitidos de `WhoIs.md`.
 
 ## Como adicionar uma nota
 
@@ -164,7 +163,6 @@ As tags de tecnologia (`react`, `nextjs`, `sql`, `docker`, `poo`, `algoritmo`, e
   - `wwwroot/lib`
   - `nextjs-dashboard`, `shop-app`
   - `Cursos/Docker/{app,netflix}`
-  - `Cursos/FastApi/{venv,__pycache__}`
   - `Cursos/Udemy/Next/{auth,data-fetching,estilos,introducao}`
   - `Cursos/Solyd/.venv` e `Cursos/Solyd/Python/{03-Api/api,04-Caller,05-Bot_Bitcoin}/{bin,lib,include}`
   - `Cursos/Solyd/Criptografia/rockyou.txt`

@@ -1,0 +1,6 @@
+dashboard
+painel
+admin
+wp_login
+search
+busca

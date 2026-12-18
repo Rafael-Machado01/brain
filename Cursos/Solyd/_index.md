@@ -36,11 +36,13 @@ tipo: index
 
 - [[Cursos/Solyd/RCON/_index|RCON — índice]]
 - [[Coleta OSINT]]
+- [[Coleta web com Python]]
 - [[DNS Enum com Python e C]]
 - [[DNS Reverse]]
 - [[Google Hacking]]
 - [[NetCat - Capturando banners]]
 - [[Nmap]]
+- [[RCON WEB]]
 - [[Scanners de rede]]
 - [[WAF IDS IPS]]
 - [[WhoIs]]
@@ -52,4 +54,4 @@ tipo: index
 - `Python/` — módulos do curso: `Fundamentos/`, `01-Agenda/`, `02-Pokemon/`, `03-Api/`, `04-Caller/` e `05-Bot_Bitcoin/`.
 - `Redes/` — notas de protocolos, comandos (`nc`, `ncat`, `ngrok`, `socat`) e scripts de socket.
 - `Criptografia/` — notas de força bruta e arquivos de apoio.
-- `RCON/` — notas de reconhecimento (DNS, OSINT, Nmap, WAF) e arquivos de apoio.
+- `RCON/` — notas de reconhecimento (DNS, OSINT, web, Nmap, WAF) e arquivos de apoio.

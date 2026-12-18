@@ -125,11 +125,13 @@ tipo: index
 
 - [[Cursos/Solyd/RCON/_index|RCON — índice]]
 - [[Coleta OSINT]]
+- [[Coleta web com Python]]
 - [[DNS Enum com Python e C]]
 - [[DNS Reverse]]
 - [[Google Hacking]]
 - [[NetCat - Capturando banners]]
 - [[Nmap]]
+- [[RCON WEB]]
 - [[Scanners de rede]]
 - [[WAF IDS IPS]]
 - [[WhoIs]]
@@ -159,4 +161,4 @@ tipo: index
 ## Notas
 
 - Os projetos em `Cursos/Udemy/Next/` são scaffolds de curso e estão ocultos do grafo pelas regras de `userIgnoreFilters`.
-- Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Vercel/*/nextjs-dashboard`, `Cursos/TipsCode/shop-app` e `Cursos/FastApi` contêm código de exemplo, não notas.
+- Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Vercel/*/nextjs-dashboard` e `Cursos/TipsCode/shop-app` contêm código de exemplo, não notas.

@@ -19,12 +19,16 @@ Mapa das notas de reconhecimento (RCON) do curso. As notas registram coleta de i
 | [[Nmap]] | scan de portas, faixas, rede e versões de serviço | — |
 | [[NetCat - Capturando banners]] | banner grabbing e scan de portas com `nc` | — |
 | [[Scanners de rede]] | port scan TCP em Python/C e ICMP fast scan | `port_scan.py`, `port_scan.c`, `icmp_fast_scan.py`, `log1.txt` |
+| [[RCON WEB]] | Burp Suite, Dirb, `robots.txt`/`sitemap.xml` e crawling | imagem em `Anexos/` |
+| [[Coleta web com Python]] | web crawler, email finder e força bruta de diretórios | `web_crawler.py`, `email_finder.py`, `bruteforce_domains.py`, `domains-wordlist.txt` |
 
 ## Arquivos
 
 - `dns_scan.sh` e `dns_wordlist.txt` — script shell e wordlist usados para testar subdomínios de `bancocn.com`.
 - `dnsenum.py` e `dnsenum.c` — força bruta de subdomínios usando a `dns_wordlist.txt`.
 - `port_scan.py`, `port_scan.c` e `icmp_fast_scan.py` — scanners de portas TCP e de hosts via ICMP.
+- `web_crawler.py`, `email_finder.py` e `bruteforce_domains.py` — coleta de links e e-mails e força bruta de diretórios; usam `requests` e `beautifulsoup4`.
+- `domains-wordlist.txt` — caminhos usados pelo `bruteforce_domains.py`.
 - `log1.txt` — saída gerada pelo `icmp_fast_scan.py` (no momento contém `[]`).
 - `pentest-bancocn/` — saídas de `dnsenum`, `wafw00f` e `whois` coletadas durante a aula.
 - `assiscity.com_ips.txt` — arquivo vazio.

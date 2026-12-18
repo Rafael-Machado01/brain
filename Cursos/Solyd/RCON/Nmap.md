@@ -90,6 +90,57 @@ PORT     STATE SERVICE VERSION
 4000/tcp open  http    Golang net/http server
 ```
 
+## Técnicas de scan
+
+### Ajustar o timing
+
+`-T2` desacelera o scan para tentar passar despercebido por firewalls e IDS (o padrão é `-T3`; `-T0` e `-T1` são ainda mais lentos):
+
+```bash
+nmap -T2 127.0.0.1
+```
+
+### Top ports
+
+```bash
+nmap --top-ports=10 127.0.0.1 --open
+```
+
+- `--top-ports=10` testa apenas as 10 portas mais comuns.
+- `--open` mostra somente portas abertas.
+
+### Alterar a porta de origem
+
+```bash
+nmap -g 53 127.0.0.1 -p 80
+```
+
+- `-g 53` (ou `--source-port 53`) envia o scan com origem na porta 53, frequentemente liberada por firewalls por ser a porta de DNS.
+
+### Fragmentar pacotes
+
+```bash
+nmap 127.0.0.1 -f -p 80
+```
+
+- `-f` fragmenta os pacotes IP para dificultar a detecção por filtros simples.
+
+### Usar decoys
+
+```bash
+nmap 127.0.0.1 -p 80 -D 10.10.10.20,129.0.0.1
+```
+
+- `-D` faz o scan parecer vir de outros endereços (decoys) além do seu. Use `RND` para gerar decoys aleatórios, por exemplo `-D RND:10`.
+
+### SYN scan
+
+```bash
+nmap -sS 127.0.0.1
+```
+
+- `-sS` faz o SYN scan (stealth scan): envia o SYN sem completar o handshake TCP. Exige privilégios de root e é o modo padrão quando o Nmap roda como root.
+
 ## Links relacionados
 
 - [[NetCat - Capturando banners]]

@@ -22,7 +22,6 @@
     "/(^|\\/)wwwroot\\/lib(\\/|$)/",
     "/(^|\\/)(nextjs-dashboard|shop-app)(\\/|$)/",
     "/^Cursos\\/Docker\\/(app|netflix)\\//",
-    "/^Cursos\\/FastApi\\/(venv|__pycache__)\\//",
     "/^Cursos\\/Udemy\\/Next\\/(auth|data-fetching|estilos|introducao)\\//",
     "/^Cursos\\/Solyd\\/\\.venv\\//",
     "/^Cursos\\/Solyd\\/Python\\/(03-Api\\/api|04-Caller|05-Bot_Bitcoin)\\/(bin|lib|include)\\//",
