@@ -137,6 +137,15 @@ tipo: index
 - [[WhoIs]]
 - [[ZoneTransfer]]
 
+### Pentest em Redes
+
+- [[Cursos/Solyd/Pentest em Redes/_index|Pentest em Redes — índice]]
+- [[Enumerando POP3 - SMTP]]
+- [[Enumerando SMB]]
+- [[Exploit Heartbleed]]
+- [[Invadindo Windows 7]]
+- [[MSFCONSOLE]]
+
 ## Docker
 
 - [[Cursos/Docker/_index|Índice do Docker]]

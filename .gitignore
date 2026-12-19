@@ -37,3 +37,6 @@ Cursos/Solyd/Criptografia/passwords.txt
 
 # Ambiente virtual usado nas aulas de Redes
 Cursos/Solyd/Redes/client_ssh/
+
+# Payloads gerados em laboratório (não versionar)
+Cursos/Solyd/Pentest em Redes/*.exe

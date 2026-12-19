@@ -5,7 +5,7 @@ tipo: index
 
 # Solyd
 
-Índice dos conteúdos de Linux, Python, Redes, Criptografia e RCON do curso Solyd.
+Índice dos conteúdos de Linux, Python, Redes, Criptografia, RCON e Pentest em Redes do curso Solyd.
 
 ## Linux
 
@@ -48,6 +48,15 @@ tipo: index
 - [[WhoIs]]
 - [[ZoneTransfer]]
 
+## Pentest em Redes
+
+- [[Cursos/Solyd/Pentest em Redes/_index|Pentest em Redes — índice]]
+- [[Enumerando POP3 - SMTP]]
+- [[Enumerando SMB]]
+- [[Exploit Heartbleed]]
+- [[Invadindo Windows 7]]
+- [[MSFCONSOLE]]
+
 ## Organização
 
 - `Linux/` — notas e scripts de shell.
@@ -55,3 +64,4 @@ tipo: index
 - `Redes/` — notas de protocolos, comandos (`nc`, `ncat`, `ngrok`, `socat`) e scripts de socket.
 - `Criptografia/` — notas de força bruta e arquivos de apoio.
 - `RCON/` — notas de reconhecimento (DNS, OSINT, web, Nmap, WAF) e arquivos de apoio.
+- `Pentest em Redes/` — notas de enumeração, exploits e pós-exploração em laboratório.
