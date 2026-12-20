@@ -69,7 +69,7 @@ brain/
     └── TakeTwo.md
 ```
 
-Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv` e `Redes/client_ssh`) não são conteúdo de estudo. Em `Cursos/Solyd/Criptografia`, `rockyou.txt` e `passwords.txt` ficam apenas no disco local e são ignorados pelo Git. Em `Cursos/Solyd/RCON`, as saídas de ferramentas em `pentest-bancocn/` são textos pequenos de laboratório e são versionadas; dados pessoais de WHOIS foram omitidos de `WhoIs.md`. Em `Cursos/Solyd/Pentest em Redes`, o payload `trojan_payload.exe` é gerado localmente, fica fora do Git e a senha de laboratório foi omitida de `Enumerando SMB.md`; os PoCs `exploit.py` e `honeypot.pl` são textos pequenos e versionados.
+Os diretórios `Cursos/Docker/app`, `Cursos/Docker/netflix`, `Cursos/Laravel/notes`, `Cursos/TipsCode/shop-app`, `Cursos/Udemy/Next` e os `nextjs-dashboard` contêm código de exemplo ou scaffolds de curso — não são notas de estudo. Em `Cursos/Solyd/Python` as notas ficam na raiz do módulo e o código nas subpastas por aula; os ambientes virtuais (`bin/`, `lib/`, `include/`, `.venv` e `Redes/client_ssh`) não são conteúdo de estudo. Em `Cursos/Solyd/Criptografia`, `rockyou.txt` e `passwords.txt` ficam apenas no disco local e são ignorados pelo Git. Em `Cursos/Solyd/RCON`, as saídas de ferramentas em `pentest-bancocn/` são textos pequenos de laboratório e são versionadas; dados pessoais de WHOIS foram omitidos de `WhoIs.md`. Em `Cursos/Solyd/Pentest em Redes`, os payloads `trojan_payload.exe` e `payload.war` são gerados localmente, ficam fora do Git e as senhas de laboratório foram omitidas de `Enumerando SMB.md` e `Invadindo o Apache Tomcat.md`; os PoCs `exploit.py` e `honeypot.pl` são textos pequenos e versionados.
 
 ## Como adicionar uma nota
 
@@ -174,6 +174,7 @@ As tags de tecnologia (`react`, `nextjs`, `sql`, `docker`, `poo`, `algoritmo`, e
 - PDFs de materiais de estudo são versionados de propósito.
 - `Cursos/Solyd/Criptografia/rockyou.txt` (wordlist de 134 MB) e `passwords.txt` (credenciais de laboratório) são ignorados pelo Git; o `rockyou.txt` também está oculto no Obsidian.
 - `Cursos/Solyd/Pentest em Redes/*.exe` (payloads gerados em laboratório, como `trojan_payload.exe`) é ignorado pelo Git; apenas os scripts de estudo são versionados.
+- `Cursos/Solyd/Pentest em Redes/*.war` (payloads gerados em laboratório, como `payload.war`) também é ignorado; os comandos e hashes ficam nos placeholders `.txt`.
 - O histórico antigo ainda contém blobs grandes. Limpar isso exige reescrever o histórico (`git filter-repo`) e fazer force-push — operação destrutiva que não é feita automaticamente.
 - Não versione `.obsidian/workspace.json`, `__MACOSX/`, `._*`, `node_modules/` ou `.next/`.
 
