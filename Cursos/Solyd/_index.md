@@ -78,3 +78,4 @@ tipo: index
 - `RCON/` — notas de reconhecimento (DNS, OSINT, web, Nmap, WAF) e arquivos de apoio.
 - `Pentest em Redes/` — notas de enumeração, exploits e pós-exploração em laboratório.
 - `Wireless/` — fundamentos de 802.11, modo monitor, captura e ataques wireless.
+- `solydlab.sh` — script de apoio ao laboratório wireless (`start`, `stop`, `clean`).

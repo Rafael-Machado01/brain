@@ -17,6 +17,10 @@ Mapa das notas de auditoria wireless do curso: fundamentos de 802.11 e Ethernet,
 | [[Wifite]] | auditoria automatizada e quebra de WEP no laboratório |
 | [[Cursos/Solyd/Wireless/Laboratório\|Laboratório Solyd WiFi]] | containers, imagens e logs do laboratório |
 
+## Scripts
+
+- `Cursos/Solyd/solydlab.sh` — sobe, para e limpa o laboratório (`start`, `stop`, `clean`).
+
 ## Observações
 
 - As redes e os BSSIDs das capturas são simulados pelo laboratório do curso; endereços começando com `02:` são localmente administrados.
