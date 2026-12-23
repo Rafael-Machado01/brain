@@ -24,11 +24,11 @@ Um MAC começando com `02:` tem o bit U/L em `1` e o I/G em `0`: é um endereço
 
 ## Filtro de MAC
 
-O MAC pode ser alterado por software com `macchanger` (ver [[Descobrir redes ocultas]]). Isso derruba o filtro de MAC de redes que só permitem dispositivos cadastrados, mas não é uma proteção real: o endereço é facilmente falsificado.
+O MAC pode ser alterado por software com `macchanger` (ver [[Dauth|Deauth e filtro de MAC]]). Isso derruba o filtro de MAC de redes que só permitem dispositivos cadastrados, mas não é uma proteção real: o endereço é facilmente falsificado.
 
 ## Links relacionados
 
 - [[Cursos/Solyd/Wireless/_index|Wireless — índice]]
 - [[Ethernet Frame]]
-- [[Descobrir redes ocultas]]
+- [[Dauth|Deauth e filtro de MAC]]
 - [[Cursos/Solyd/Redes/Introdução|Introdução a Redes]]

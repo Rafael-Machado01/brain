@@ -44,6 +44,7 @@ Cursos/Solyd/Pentest em Redes/*.war
 
 # Laboratório wireless (tar, logs, resultados e capturas locais)
 Cursos/Solyd/Wireless/solydwifilab/
-Cursos/Solyd/Wireless/*.cap
-Cursos/Solyd/Wireless/*.csv
-Cursos/Solyd/Wireless/*.netxml
+Cursos/Solyd/Wireless/**/*.cap
+Cursos/Solyd/Wireless/**/*.csv
+Cursos/Solyd/Wireless/**/*.netxml
+Cursos/Solyd/Wireless/Atacks/wep/

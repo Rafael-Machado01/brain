@@ -66,6 +66,9 @@ tipo: index
 - [[Ethernet Frame]]
 - [[Manipulando interface Wireless]]
 - [[Descobrir redes ocultas]]
+- [[Cursos/Solyd/Wireless/Atacks/Dauth|Deauth e filtro de MAC]]
+- [[Cursos/Solyd/Wireless/Atacks/Descobrindo SSID com BruteForce|Descobrindo o SSID com brute force]]
+- [[Cursos/Solyd/Wireless/Atacks/Invadindo Rede WEP - FMS|Invadindo uma rede WEP — FMS]]
 - [[Wifite]]
 - [[Cursos/Solyd/Wireless/Laboratório|Laboratório Solyd WiFi]]
 
@@ -77,5 +80,5 @@ tipo: index
 - `Criptografia/` — notas de força bruta e arquivos de apoio.
 - `RCON/` — notas de reconhecimento (DNS, OSINT, web, Nmap, WAF) e arquivos de apoio.
 - `Pentest em Redes/` — notas de enumeração, exploits e pós-exploração em laboratório.
-- `Wireless/` — fundamentos de 802.11, modo monitor, captura e ataques wireless.
+- `Wireless/` — fundamentos de 802.11, modo monitor, captura, ataques (`Atacks/bruteforce/` e `Atacks/wep/`) e automação com `Wifite`.
 - `solydlab.sh` — script de apoio ao laboratório wireless (`start`, `stop`, `clean`).

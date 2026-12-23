@@ -155,6 +155,9 @@ tipo: index
 - [[Ethernet Frame]]
 - [[Manipulando interface Wireless]]
 - [[Descobrir redes ocultas]]
+- [[Cursos/Solyd/Wireless/Atacks/Dauth|Deauth e filtro de MAC]]
+- [[Cursos/Solyd/Wireless/Atacks/Descobrindo SSID com BruteForce|Descobrindo o SSID com brute force]]
+- [[Cursos/Solyd/Wireless/Atacks/Invadindo Rede WEP - FMS|Invadindo uma rede WEP — FMS]]
 - [[Wifite]]
 - [[Cursos/Solyd/Wireless/Laboratório|Laboratório Solyd WiFi]]
 

@@ -26,6 +26,7 @@
     "/^Cursos\\/Solyd\\/\\.venv\\//",
     "/^Cursos\\/Solyd\\/Python\\/(03-Api\\/api|04-Caller|05-Bot_Bitcoin)\\/(bin|lib|include)\\//",
     "/^Cursos\\/Solyd\\/Criptografia\\/rockyou\\.txt$/",
-    "/^Cursos\\/Solyd\\/Wireless\\/solydwifilab\\//"
+    "/^Cursos\\/Solyd\\/Wireless\\/solydwifilab\\//",
+    "/^Cursos\\/Solyd\\/Wireless\\/Atacks\\/wep\\//"
   ]
 }
