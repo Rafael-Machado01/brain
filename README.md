@@ -1,6 +1,6 @@
 # Brain
 
-Vault pessoal de estudos no [Obsidian](https://obsidian.md): faculdade, cursos online, livros e ferramentas.
+Vault pessoal de estudos no [Obsidian](https://obsidian.md): faculdade, cursos online, livros e ferramentas..
 
 ## Comece por aqui
 
